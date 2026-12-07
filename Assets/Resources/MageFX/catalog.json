@@ -1,0 +1,424 @@
+{
+  "entries": [
+    {
+      "name": "ice-crystal",
+      "width": 96,
+      "height": 100,
+      "columns": 7,
+      "count": 36,
+      "pivotX": 0.5,
+      "pivotY": 0.365,
+      "visibleWidth": 46
+    },
+    {
+      "name": "arcane-orb",
+      "width": 136,
+      "height": 112,
+      "columns": 5,
+      "count": 29,
+      "pivotX": 0.5,
+      "pivotY": 0.4464285714285714,
+      "visibleWidth": 70
+    },
+    {
+      "name": "magic-circle-cast",
+      "width": 200,
+      "height": 220,
+      "columns": 8,
+      "count": 48,
+      "pivotX": 0.5,
+      "pivotY": 0.509090909090909,
+      "visibleWidth": 160
+    },
+    {
+      "name": "heal-aoe",
+      "width": 256,
+      "height": 136,
+      "columns": 5,
+      "count": 36,
+      "pivotX": 0.501953125,
+      "pivotY": 0.44852941176470584,
+      "visibleWidth": 215
+    },
+    {
+      "name": "frost-nova",
+      "width": 288,
+      "height": 192,
+      "columns": 6,
+      "count": 42,
+      "pivotX": 0.5052083333333334,
+      "pivotY": 0.3984375,
+      "visibleWidth": 255
+    },
+    {
+      "name": "divine-shield",
+      "width": 88,
+      "height": 84,
+      "columns": 6,
+      "count": 29,
+      "pivotX": 0.5,
+      "pivotY": 0.4642857142857143,
+      "visibleWidth": 66
+    },
+    {
+      "name": "flame-pillar",
+      "width": 184,
+      "height": 256,
+      "columns": 10,
+      "count": 61,
+      "pivotX": 0.5027173913043478,
+      "pivotY": 0.466796875,
+      "visibleWidth": 169
+    },
+    {
+      "name": "lightning-strike",
+      "width": 240,
+      "height": 264,
+      "columns": 7,
+      "count": 37,
+      "pivotX": 0.5020833333333333,
+      "pivotY": 0.5170454545454546,
+      "visibleWidth": 207
+    },
+    {
+      "name": "void-orb",
+      "width": 168,
+      "height": 160,
+      "columns": 7,
+      "count": 38,
+      "pivotX": 0.5029761904761905,
+      "pivotY": 0.446875,
+      "visibleWidth": 125
+    },
+    {
+      "name": "sunburst",
+      "width": 128,
+      "height": 128,
+      "columns": 7,
+      "count": 48,
+      "pivotX": 0.48828125,
+      "pivotY": 0.5,
+      "visibleWidth": 99
+    },
+    {
+      "name": "claw-swipe",
+      "width": 128,
+      "height": 96,
+      "columns": 3,
+      "count": 12,
+      "pivotX": 0.47265625,
+      "pivotY": 0.32291666666666663,
+      "visibleWidth": 57
+    },
+    {
+      "name": "ice-shatter",
+      "width": 224,
+      "height": 112,
+      "columns": 5,
+      "count": 35,
+      "pivotX": 0.48214285714285715,
+      "pivotY": 0.4107142857142857,
+      "visibleWidth": 176
+    },
+    {
+      "name": "ground-slam",
+      "width": 288,
+      "height": 208,
+      "columns": 6,
+      "count": 39,
+      "pivotX": 0.4982638888888889,
+      "pivotY": 0.4110576923076923,
+      "visibleWidth": 233
+    },
+    {
+      "name": "snowflake-burst",
+      "width": 140,
+      "height": 120,
+      "columns": 6,
+      "count": 39,
+      "pivotX": 0.48928571428571427,
+      "pivotY": 0.5125,
+      "visibleWidth": 83
+    },
+    {
+      "name": "hex-sigil",
+      "width": 168,
+      "height": 128,
+      "columns": 7,
+      "count": 51,
+      "pivotX": 0.5,
+      "pivotY": 0.51171875,
+      "visibleWidth": 118
+    },
+    {
+      "name": "dark-explosion",
+      "width": 280,
+      "height": 248,
+      "columns": 7,
+      "count": 47,
+      "pivotX": 0.4982142857142857,
+      "pivotY": 0.5221774193548387,
+      "visibleWidth": 247
+    },
+    {
+      "name": "hit-spark",
+      "width": 136,
+      "height": 80,
+      "columns": 3,
+      "count": 7,
+      "pivotX": 0.5735294117647058,
+      "pivotY": 0.5,
+      "visibleWidth": 102
+    },
+    {
+      "name": "ball-lightning",
+      "width": 136,
+      "height": 104,
+      "columns": 7,
+      "count": 48,
+      "pivotX": 0.4632352941176471,
+      "pivotY": 0.4182692307692307,
+      "visibleWidth": 110
+    },
+    {
+      "name": "spirit-flame",
+      "width": 80,
+      "height": 124,
+      "columns": 8,
+      "count": 36,
+      "pivotX": 0.5,
+      "pivotY": 0.47580645161290325,
+      "visibleWidth": 44
+    },
+    {
+      "name": "rune-circle",
+      "width": 136,
+      "height": 100,
+      "columns": 6,
+      "count": 48,
+      "pivotX": 0.5,
+      "pivotY": 0.41500000000000004,
+      "visibleWidth": 108
+    },
+    {
+      "name": "root-snare",
+      "width": 128,
+      "height": 96,
+      "columns": 5,
+      "count": 33,
+      "pivotX": 0.49609375,
+      "pivotY": 0.30729166666666663,
+      "visibleWidth": 111
+    },
+    {
+      "name": "icicle-fall",
+      "width": 152,
+      "height": 120,
+      "columns": 6,
+      "count": 32,
+      "pivotX": 0.5098684210526315,
+      "pivotY": 0.4916666666666667,
+      "visibleWidth": 129
+    },
+    {
+      "name": "thunderclap",
+      "width": 288,
+      "height": 156,
+      "columns": 4,
+      "count": 24,
+      "pivotX": 0.4965277777777778,
+      "pivotY": 0.41025641025641024,
+      "visibleWidth": 252
+    },
+    {
+      "name": "fire-ring",
+      "width": 224,
+      "height": 128,
+      "columns": 6,
+      "count": 48,
+      "pivotX": 0.5,
+      "pivotY": 0.40625,
+      "visibleWidth": 192
+    },
+    {
+      "name": "blink-in",
+      "width": 136,
+      "height": 96,
+      "columns": 4,
+      "count": 18,
+      "pivotX": 0.5110294117647058,
+      "pivotY": 0.41145833333333337,
+      "visibleWidth": 83
+    },
+    {
+      "name": "blink-out",
+      "width": 136,
+      "height": 96,
+      "columns": 4,
+      "count": 20,
+      "pivotX": 0.5183823529411765,
+      "pivotY": 0.45833333333333337,
+      "visibleWidth": 113
+    },
+    {
+      "name": "heavy-cleave",
+      "width": 208,
+      "height": 116,
+      "columns": 4,
+      "count": 24,
+      "pivotX": 0.4639423076923077,
+      "pivotY": 0.44396551724137934,
+      "visibleWidth": 145
+    },
+    {
+      "name": "eclipse",
+      "width": 160,
+      "height": 144,
+      "columns": 7,
+      "count": 48,
+      "pivotX": 0.484375,
+      "pivotY": 0.48958333333333337,
+      "visibleWidth": 149
+    },
+    {
+      "name": "emerald-spines",
+      "width": 264,
+      "height": 112,
+      "columns": 7,
+      "count": 91,
+      "pivotX": 0.09090909090909091,
+      "pivotY": 0.1428571428571429,
+      "visibleWidth": 172
+    },
+    {
+      "name": "lumi-arc",
+      "width": 200,
+      "height": 100,
+      "columns": 3,
+      "count": 15,
+      "pivotX": 0.09,
+      "pivotY": 0.5,
+      "visibleWidth": 164
+    },
+    {
+      "name": "zap-hit",
+      "width": 144,
+      "height": 112,
+      "columns": 5,
+      "count": 28,
+      "pivotX": 0.5277777777777778,
+      "pivotY": 0.5,
+      "visibleWidth": 90
+    },
+    {
+      "name": "lumi-orb",
+      "width": 41,
+      "height": 46,
+      "columns": 9,
+      "count": 58,
+      "pivotX": 0.5,
+      "pivotY": 0.5,
+      "visibleWidth": 41,
+      "fps": 24
+    },
+    {
+      "name": "lumi-bolt",
+      "width": 64,
+      "height": 50,
+      "columns": 9,
+      "count": 96,
+      "pivotX": 0.5,
+      "pivotY": 0.5,
+      "visibleWidth": 64,
+      "fps": 24
+    },
+    {
+      "name": "lumi-void",
+      "width": 46,
+      "height": 50,
+      "columns": 10,
+      "count": 77,
+      "pivotX": 0.5,
+      "pivotY": 0.5,
+      "visibleWidth": 46,
+      "fps": 24
+    },
+    {
+      "name": "lumi-shield",
+      "width": 70,
+      "height": 74,
+      "columns": 9,
+      "count": 62,
+      "pivotX": 0.5,
+      "pivotY": 0.5,
+      "visibleWidth": 70,
+      "fps": 24
+    },
+    {
+      "name": "lumi-pillar",
+      "width": 160,
+      "height": 211,
+      "columns": 8,
+      "count": 39,
+      "pivotX": 0.4970414201183432,
+      "pivotY": 0.10313901345291476,
+      "visibleWidth": 160,
+      "fps": 30
+    },
+    {
+      "name": "lumi-strike",
+      "width": 160,
+      "height": 182,
+      "columns": 6,
+      "count": 30,
+      "pivotX": 0.4978165938864629,
+      "pivotY": 0.13026819923371646,
+      "visibleWidth": 160,
+      "fps": 30
+    },
+    {
+      "name": "lumi-zap",
+      "width": 86,
+      "height": 68,
+      "columns": 4,
+      "count": 20,
+      "pivotX": 0.5,
+      "pivotY": 0.5,
+      "visibleWidth": 86,
+      "fps": 30
+    },
+    {
+      "name": "lumi-spark",
+      "width": 54,
+      "height": 32,
+      "columns": 3,
+      "count": 11,
+      "pivotX": 0.5,
+      "pivotY": 0.5,
+      "visibleWidth": 54,
+      "fps": 30
+    },
+    {
+      "name": "lumi-heal",
+      "width": 179,
+      "height": 89,
+      "columns": 6,
+      "count": 63,
+      "pivotX": 0.5,
+      "pivotY": 0.5,
+      "visibleWidth": 179,
+      "fps": 30
+    },
+    {
+      "name": "lumi-sun",
+      "width": 106,
+      "height": 102,
+      "columns": 8,
+      "count": 54,
+      "pivotX": 0.5,
+      "pivotY": 0.5,
+      "visibleWidth": 106,
+      "fps": 30
+    }
+  ]
+}
